@@ -25,4 +25,6 @@ dist-ssr
 
 # Coursework brief (not mine to publish)
 docs/brief.pdf
-CLAUDE.md
+.CLAUDE.md
+.AI_LOG.md
+
