@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Coursework brief (not mine to publish)
+docs/brief.pdf
+CLAUDE.md
